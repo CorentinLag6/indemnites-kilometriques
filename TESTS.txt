@@ -1,0 +1,25 @@
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.010s
+
+OK
+✔ 5 CV 8000 km (1.038815ms)
+✔ 5 CV 5000 km (0.144608ms)
+✔ 5 CV 5001 km (0.131808ms)
+✔ 5 CV 20000 km (0.115013ms)
+✔ 5 CV 20001 km (0.13947ms)
+✔ électrique 5 CV 8000 km (0.110457ms)
+✔ moto 3000 km (0.111848ms)
+✔ moto 3001 km (0.125199ms)
+✔ cyclomoteur 7000 km (0.175495ms)
+✔ zéro (0.299441ms)
+✔ saisies invalides (0.387113ms)
+✔ tous les millésimes livrables : six familles et résultats finis (1.640415ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 105.056967
